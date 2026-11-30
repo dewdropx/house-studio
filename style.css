@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+    --color-gold: #d69e3a;
+    --color-golddark: #b8842f;
+    --color-dark: #1c1c20;
+    --color-darkcard: #26262c;
+    --color-cream: #f5f1ea;
+    --color-ink: #111111;
+    --color-muted: #555555;
+
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
