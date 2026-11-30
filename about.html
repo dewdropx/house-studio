@@ -6,111 +6,131 @@
     <title>House Studio | Our studio story</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#d69e3a',
+                        golddark: '#b8842f',
+                        dark: '#1c1c20',
+                        darkcard: '#26262c',
+                        cream: '#f5f1ea',
+                        ink: '#111111',
+                        muted: '#555555'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 <body>
-    <header>
+    <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
         House Studio
         <nav aria-label="Main">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="lessons.html">Lessons</a></li>
-                <li><a href="about.html" aria-current="page">About</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="contact.html" class="nav-cta">Book a lesson</a></li>
+            <ul class="flex items-center gap-6 list-none m-0 p-0">
+                <li><a href="index.html" class="text-white text-sm font-normal hover:text-gold">Home</a></li>
+                <li><a href="lessons.html" class="text-white text-sm font-normal hover:text-gold">Lessons</a></li>
+                <li><a href="about.html" aria-current="page" class="text-gold text-sm font-normal">About</a></li>
+                <li><a href="faq.html" class="text-white text-sm font-normal hover:text-gold">FAQ</a></li>
+                <li><a href="contact.html" class="text-white text-sm font-normal hover:text-gold">Contact</a></li>
+                <li><a href="contact.html" class="bg-gold text-ink text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-golddark">Book a lesson</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="band-dark hero">
-            <h1>Our studio story</h1>
-            <p>
+        <section class="bg-dark text-center px-8 py-20">
+            <h1 class="text-white text-3xl md:text-5xl font-bold mb-4">Our studio story</h1>
+            <p class="text-neutral-300 text-lg max-w-xl mx-auto mb-8">
                 House Studio has welcomed aspiring musicians of every age into a warm, modern space built on patient guidance and real progress.
             </p>
-            <img src="images/studio.jpg" alt="Acoustic guitar and piano in a warm modern music studio with amber light">
+            <img src="images/studio.jpg" alt="Acoustic guitar and piano in a warm modern music studio with amber light" class="block w-full max-w-4xl mx-auto mt-12 rounded-xl">
         </section>
 
-        <section>
-            <h2>Built around the music you want to play</h2>
-            <p>
+        <section class="bg-cream text-center px-8 py-16">
+            <h2 class="text-3xl font-bold mb-4">Built around the music you want to play</h2>
+            <p class="max-w-xl mx-auto text-muted mb-8">
                 House Studio began as a single practice room and grew into a warm, modern space where aspiring musicians of every age learn and perform with confidence.
             </p>
             <img src="images/studio-guitar.jpg" alt="Acoustic guitar leaning against a wooden wall in warm light">
         </section>
 
-        <section class="grid-3">
-            <h2>Meet the teachers</h2>
+        <section class="bg-cream text-center px-8 py-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <h2 class="col-span-full text-3xl font-bold mb-4">Meet the teachers</h2>
 
-            <figure>
-                <img src="images/daniel.jpg" alt="Daniel Brooks, guitar teacher at House Studio">
+            <figure class="bg-white rounded-xl p-6 shadow m-0">
+                <img src="images/daniel.jpg" alt="Daniel Brooks, guitar teacher at House Studio" class="block w-full rounded-lg mb-4">
                 <figcaption>
-                    <h3>Daniel Brooks</h3>
-                    <p>
+                    <h3 class="text-xl font-semibold mb-2">Daniel Brooks</h3>
+                    <p class="text-muted m-0">
                         Guitar - acoustic and electric, 10 years teaching experience
                     </p>
                 </figcaption>
             </figure>
 
-            <figure>
-                <img src="images/eleanor.jpg" alt="Eleanor Hayes, piano teacher at House Studio">
+            <figure class="bg-white rounded-xl p-6 shadow m-0">
+                <img src="images/eleanor.jpg" alt="Eleanor Hayes, piano teacher at House Studio" class="block w-full rounded-lg mb-4">
                 <figcaption>
-                    <h3>Eleanor Hayes</h3>
-                    <p>
+                    <h3 class="text-xl font-semibold mb-2">Eleanor Hayes</h3>
+                    <p class="text-muted m-0">
                         Piano - classical and contemporary, patient with beginners
                     </p>
                 </figcaption>
             </figure>
 
-            <figure>
-                <img src="images/priya.jpg" alt="Priya Sharma, vocal coach at House Studio">
+            <figure class="bg-white rounded-xl p-6 shadow m-0">
+                <img src="images/priya.jpg" alt="Priya Sharma, vocal coach at House Studio" class="block w-full rounded-lg mb-4">
                 <figcaption>
-                    <h3>Priya Sharma</h3>
-                    <p>
+                    <h3 class="text-xl font-semibold mb-2">Priya Sharma</h3>
+                    <p class="text-muted m-0">
                         Vocals - performance coach, all ages
                     </p>
                 </figcaption>
             </figure>
         </section>
 
-        <section class="band-dark cta">
-            <h2>Start your music journey with House Studio</h2>
-            <p>
+        <section class="bg-dark text-white text-center px-8 py-20">
+            <h2 class="text-3xl font-bold mb-4">Start your music journey with House Studio</h2>
+            <p class="text-neutral-300 max-w-xl mx-auto mb-8">
                 Book your first lesson today and learn guitar, piano, vocals, or drums in a warm, professional studio.
             </p>
-            <a href="contact.html" class="btn btn-gold">Book a lesson</a>
+            <a href="contact.html" class="inline-block bg-gold text-ink font-semibold px-7 py-3 rounded-lg hover:bg-golddark mx-2">Book a lesson</a>
         </section>
     </main>
 
-    <footer>
-        <p>
+    <footer class="bg-dark text-white px-8 py-10 flex flex-wrap justify-between gap-8">
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             House Studio builds confident musicians of all ages through warm, personalized instruction in a creative space.
         </p>
 
         <nav aria-label="Footer">
-            <ul>
-                <li><a href="lessons.html">Guitar Lessons</a></li>
-                <li><a href="lessons.html">Piano Lessons</a></li>
-                <li><a href="lessons.html">Vocal Lessons</a></li>
-                <li><a href="lessons.html">Drum Lessons</a></li>
+            <ul class="list-none m-0 p-0">
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Guitar Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Piano Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Vocal Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Drum Lessons</a></li>
             </ul>
         </nav>
 
-        <p>
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             Studio Hours<br>
             Mon-Fri: 2pm-9pm<br>
             Saturday: 9am-5pm<br>
             Sunday: Closed
         </p>
 
-        <address>
+        <address class="not-italic text-neutral-400 leading-relaxed">
             123 Melody Lane, Portland, OR 97204<br>
             (503) 555-0198<br>
             hello@housestudiopdx.com
         </address>
 
-        <small>
+        <small class="basis-full text-center text-neutral-500 mt-4">
             &copy; 2026 House Studio. All rights reserved. Locally owned music lessons for all ages since 2014.
         </small>
     </footer>

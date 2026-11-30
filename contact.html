@@ -6,54 +6,74 @@
     <title>House Studio | Get in touch</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#d69e3a',
+                        golddark: '#b8842f',
+                        dark: '#1c1c20',
+                        darkcard: '#26262c',
+                        cream: '#f5f1ea',
+                        ink: '#111111',
+                        muted: '#555555'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 <body>
-    <header>
+    <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
         House Studio
         <nav aria-label="Main">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="lessons.html">Lessons</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="contact.html" aria-current="page">Contact</a></li>
-                <li><a href="contact.html" class="nav-cta">Book a lesson</a></li>
+            <ul class="flex items-center gap-6 list-none m-0 p-0">
+                <li><a href="index.html" class="text-white text-sm font-normal hover:text-gold">Home</a></li>
+                <li><a href="lessons.html" class="text-white text-sm font-normal hover:text-gold">Lessons</a></li>
+                <li><a href="about.html" class="text-white text-sm font-normal hover:text-gold">About</a></li>
+                <li><a href="faq.html" class="text-white text-sm font-normal hover:text-gold">FAQ</a></li>
+                <li><a href="contact.html" aria-current="page" class="text-gold text-sm font-normal">Contact</a></li>
+                <li><a href="contact.html" class="bg-gold text-ink text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-golddark">Book a lesson</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="band-dark hero">
-            <h1>Get in touch with House Studio</h1>
-            <p>
+        <section class="bg-dark text-center px-8 py-20">
+            <h1 class="text-white text-3xl md:text-5xl font-bold mb-4">Get in touch with House Studio</h1>
+            <p class="text-neutral-300 text-lg max-w-xl mx-auto mb-8">
                 Visit us, call, or send a message to book your first lesson.
             </p>
         </section>
 
-        <section>
-            <form action="#" method="post">
-                <fieldset>
-                    <legend>Request a lesson</legend>
+        <section class="bg-cream text-center px-8 py-16">
+            <form action="#" method="post" class="bg-white rounded-xl shadow p-8 max-w-xl mx-auto text-left">
+                <fieldset class="border-0 p-0 m-0 space-y-4">
+                    <legend class="text-2xl font-semibold mb-2">Request a lesson</legend>
 
                     <p>
                         Tell us which instrument you want to learn and when you are free. We will reply within one business day to arrange your first session.
                     </p>
 
                     <p>
-                        <label for="inquiry-name">Full name</label>
-                        <input type="text" id="inquiry-name" name="full_name" placeholder="Your name" required>
+                        <label for="inquiry-name" class="block font-semibold mb-1.5">Full name</label>
+                        <input type="text" id="inquiry-name" name="full_name" placeholder="Your name" required class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                     </p>
 
                     <p>
-                        <label for="inquiry-email">Email address</label>
-                        <input type="email" id="inquiry-email" name="email_address" placeholder="you@example.com" required>
+                        <label for="inquiry-email" class="block font-semibold mb-1.5">Email address</label>
+                        <input type="email" id="inquiry-email" name="email_address" placeholder="you@example.com" required class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                     </p>
 
                     <p>
-                        <label for="inquiry-instrument">Instrument</label>
+                        <label for="inquiry-instrument" class="block font-semibold mb-1.5">Instrument</label>
 
-                        <select id="inquiry-instrument" name="instrument">
+                        <select id="inquiry-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                             <option value="guitar">Guitar</option>
                             <option value="piano">Piano</option>
                             <option value="vocals">Vocals</option>
@@ -62,26 +82,26 @@
                     </p>
 
                     <p>
-                        <label for="inquiry-message">Message</label>
-                        <textarea id="inquiry-message" name="message" rows="5" placeholder="Tell us what you want to learn"></textarea>
+                        <label for="inquiry-message" class="block font-semibold mb-1.5">Message</label>
+                        <textarea id="inquiry-message" name="message" rows="5" placeholder="Tell us what you want to learn" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold"></textarea>
                     </p>
 
                     <p>
-                        <button type="submit">Send</button>
+                        <button type="submit" class="bg-gold text-ink font-semibold px-7 py-3 rounded-lg hover:bg-golddark">Send</button>
                     </p>
                 </fieldset>
             </form>
         </section>
 
-        <section>
-            <form action="#" method="post">
-                <fieldset>
-                    <legend>Book your first lesson</legend>
+        <section class="bg-cream text-center px-8 py-16">
+            <form action="#" method="post" class="bg-white rounded-xl shadow p-8 max-w-xl mx-auto text-left">
+                <fieldset class="border-0 p-0 m-0 space-y-4">
+                    <legend class="text-2xl font-semibold mb-2">Book your first lesson</legend>
 
                     <p>
-                        <label for="booking-instrument">Instrument</label>
+                        <label for="booking-instrument" class="block font-semibold mb-1.5">Instrument</label>
 
-                        <select id="booking-instrument" name="instrument">
+                        <select id="booking-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                             <option value="guitar">Guitar</option>
                             <option value="piano">Piano</option>
                             <option value="vocals">Vocals</option>
@@ -90,9 +110,9 @@
                     </p>
 
                     <p>
-                        <label for="booking-day">Preferred day</label>
-                        
-                        <select id="booking-day" name="preferred_day">
+                        <label for="booking-day" class="block font-semibold mb-1.5">Preferred day</label>
+
+                        <select id="booking-day" name="preferred_day" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                             <option value="monday">Monday</option>
                             <option value="tuesday">Tuesday</option>
                             <option value="wednesday">Wednesday</option>
@@ -102,60 +122,59 @@
                         </select>
                     </p>
 
-                    <fieldset>
-                        <legend>Preferred time slot</legend>
+                    <fieldset class="border-0 p-0">
+                        <legend class="text-base font-semibold mb-2">Preferred time slot</legend>
 
-                        <label>
-                            <input type="radio" name="time_slot" value="afternoon">
+                        <label class="inline-block font-normal mr-5 mb-2">
+                            <input type="radio" name="time_slot" value="afternoon" class="mr-1.5">
                             Afternoon, 2pm-5pm
                         </label>
 
-                        <label>
-                            <input type="radio" name="time_slot" value="evening">
+                        <label class="inline-block font-normal mr-5 mb-2">
+                            <input type="radio" name="time_slot" value="evening" class="mr-1.5">
                             Evening, 5pm-9pm
                         </label>
                     </fieldset>
 
-                    <fieldset>
-                        <legend>Student age group</legend>
+                    <fieldset class="border-0 p-0">
+                        <legend class="text-base font-semibold mb-2">Student age group</legend>
 
-                        <label>
-                            <input type="radio" name="age_group" value="kid">
+                        <label class="inline-block font-normal mr-5 mb-2">
+                            <input type="radio" name="age_group" value="kid" class="mr-1.5">
                             Kid, 6-12
                         </label>
 
-                        <label>
-                            <input type="radio" name="age_group" value="teen">
+                        <label class="inline-block font-normal mr-5 mb-2">
+                            <input type="radio" name="age_group" value="teen" class="mr-1.5">
                             Teen, 13-17
                         </label>
 
-                        <label>
-                            <input type="radio" name="age_group" value="adult">
+                        <label class="inline-block font-normal mr-5 mb-2">
+                            <input type="radio" name="age_group" value="adult" class="mr-1.5">
                             Adult, 18+
                         </label>
                     </fieldset>
 
                     <p>
-                        <label for="booking-name">Full name</label>
-                        <input type="text" id="booking-name" name="full_name" placeholder="Your name" required>
+                        <label for="booking-name" class="block font-semibold mb-1.5">Full name</label>
+                        <input type="text" id="booking-name" name="full_name" placeholder="Your name" required class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                     </p>
 
                     <p>
-                        <label for="booking-email">Email address</label>
-                        <input type="email" id="booking-email" name="email_address" placeholder="you@example.com" required>
+                        <label for="booking-email" class="block font-semibold mb-1.5">Email address</label>
+                        <input type="email" id="booking-email" name="email_address" placeholder="you@example.com" required class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
                     </p>
 
                     <p>
-                        <button type="submit">Book</button>
+                        <button type="submit" class="bg-gold text-ink font-semibold px-7 py-3 rounded-lg hover:bg-golddark">Book</button>
                     </p>
                 </fieldset>
             </form>
         </section>
 
-        <section>
-            <h2>Visit the studio</h2>
-
-            <p>
+        <section class="bg-cream text-center px-8 py-16">
+            <h2 class="text-3xl font-bold mb-4">Visit the studio</h2>
+            <p class="max-w-xl mx-auto text-muted mb-8">
                 Drop by for a tour, call us to book your first lesson, or send an email anytime.
             </p>
 
@@ -170,34 +189,34 @@
         </section>
     </main>
 
-    <footer>
-        <p>
+    <footer class="bg-dark text-white px-8 py-10 flex flex-wrap justify-between gap-8">
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             House Studio builds confident musicians of all ages through warm, personalized instruction in a creative space.
         </p>
 
         <nav aria-label="Footer">
-            <ul>
-                <li><a href="lessons.html">Guitar Lessons</a></li>
-                <li><a href="lessons.html">Piano Lessons</a></li>
-                <li><a href="lessons.html">Vocal Lessons</a></li>
-                <li><a href="lessons.html">Drum Lessons</a></li>
+            <ul class="list-none m-0 p-0">
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Guitar Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Piano Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Vocal Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Drum Lessons</a></li>
             </ul>
         </nav>
 
-        <p>
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             Studio Hours<br>
             Mon-Fri: 2pm-9pm<br>
             Saturday: 9am-5pm<br>
             Sunday: Closed
         </p>
 
-        <address>
+        <address class="not-italic text-neutral-400 leading-relaxed">
             123 Melody Lane, Portland, OR 97204<br>
             (503) 555-0198<br>
             hello@housestudiopdx.com
         </address>
 
-        <small>
+        <small class="basis-full text-center text-neutral-500 mt-4">
             &copy; 2026 House Studio. All rights reserved. Locally owned music lessons for all ages since 2014.
         </small>
     </footer>

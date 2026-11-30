@@ -6,142 +6,163 @@
     <title>House Studio | Lessons for every musician</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#d69e3a',
+                        golddark: '#b8842f',
+                        dark: '#1c1c20',
+                        darkcard: '#26262c',
+                        cream: '#f5f1ea',
+                        ink: '#111111',
+                        muted: '#555555'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 <body>
-    <header>
+    <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
         House Studio
         <nav aria-label="Main">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="lessons.html" aria-current="page">Lessons</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="contact.html" class="nav-cta">Book a lesson</a></li>
+            <ul class="flex items-center gap-6 list-none m-0 p-0">
+                <li><a href="index.html" class="text-white text-sm font-normal hover:text-gold">Home</a></li>
+                <li><a href="lessons.html" aria-current="page" class="text-gold text-sm font-normal">Lessons</a></li>
+                <li><a href="about.html" class="text-white text-sm font-normal hover:text-gold">About</a></li>
+                <li><a href="faq.html" class="text-white text-sm font-normal hover:text-gold">FAQ</a></li>
+                <li><a href="contact.html" class="text-white text-sm font-normal hover:text-gold">Contact</a></li>
+                <li><a href="contact.html" class="bg-gold text-ink text-sm font-semibold px-5 py-2.5 rounded-lg hover:bg-golddark">Book a lesson</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="band-dark hero">
-            <h1>Lessons for every musician</h1>
-            <p>
+        <section class="bg-dark text-center px-8 py-20">
+            <h1 class="text-white text-3xl md:text-5xl font-bold mb-4">Lessons for every musician</h1>
+            <p class="text-neutral-300 text-lg max-w-xl mx-auto mb-8">
                 Explore one-to-one instruction in guitar, piano, vocals, drums and more with professional teachers who meet you at your level.
             </p>
         </section>
 
-        <section>
-            <h2>All lessons</h2>
-            <p>
+        <section class="bg-cream text-center px-8 py-16">
+            <h2 class="text-3xl font-bold mb-4">All lessons</h2>
+            <p class="max-w-xl mx-auto text-muted mb-8">
                 Choose an instrument and start learning with structured lessons designed for every age and goal.
             </p>
-            <table>
-                <caption>All lessons</caption>
+
+            <table class="w-full max-w-4xl mx-auto bg-white rounded-xl shadow overflow-hidden">
+                <caption class="text-xl font-semibold pb-4">All lessons</caption>
                 <thead>
                     <tr>
-                        <th scope="col">Lesson</th>
-                        <th scope="col">What you learn</th>
-                        <th scope="col">Price per lesson</th>
+                        <th scope="col" class="bg-dark text-white text-left px-4 py-3">Lesson</th>
+                        <th scope="col" class="bg-dark text-white text-left px-4 py-3">What you learn</th>
+                        <th scope="col" class="bg-dark text-white text-left px-4 py-3">Price per lesson</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <th scope="row">Guitar</th>
-                        <td>Acoustic and electric guitar for beginners to advanced players.</td>
-                        <td>$45</td>
+                    <tr class="even:bg-cream">
+                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Guitar</th>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">Acoustic and electric guitar for beginners to advanced players.</td>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">$45</td>
                     </tr>
-                    <tr>
-                        <th scope="row">Piano</th>
-                        <td>Classical and contemporary piano with technique, theory, and repertoire.</td>
-                        <td>$50</td>
+                    <tr class="even:bg-cream">
+                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Piano</th>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">Classical and contemporary piano with technique, theory, and repertoire.</td>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">$50</td>
                     </tr>
-                    <tr>
-                        <th scope="row">Vocals</th>
-                        <td>Build confidence, range, and control with one to one vocal coaching.</td>
-                        <td>$45</td>
+                    <tr class="even:bg-cream">
+                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Vocals</th>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">Build confidence, range, and control with one to one vocal coaching.</td>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">$45</td>
                     </tr>
-                    <tr>
-                        <th scope="row">Drums</th>
-                        <td>Learn rhythm, coordination, and grooves across rock, pop, and jazz.</td>
-                        <td>$55</td>
+                    <tr class="even:bg-cream">
+                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Drums</th>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">Learn rhythm, coordination, and grooves across rock, pop, and jazz.</td>
+                        <td class="text-left px-4 py-3 border-b border-neutral-100">$55</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
-        <section class="grid-4">
-            <h2>Personalized lessons for every age and stage</h2>
-            <p>
+        <section class="bg-cream text-center px-8 py-16 grid grid-cols-1 md:grid-cols-4 gap-6">
+            <h2 class="col-span-full text-3xl font-bold mb-4">Personalized lessons for every age and stage</h2>
+            <p class="col-span-full max-w-xl mx-auto text-muted mb-8">
                 Our teachers meet students where they are, building confidence through patient guidance and music students actually want to play.
             </p>
 
-            <article class="card">
-                <h3>Age-friendly instruction</h3>
-                <p>
+            <article class="bg-white rounded-xl p-6 shadow">
+                <h3 class="text-xl font-semibold mb-2">Age-friendly instruction</h3>
+                <p class="text-muted m-0">
                     Kids, teens and adults each get repertoire and pacing matched to their goals and attention span.
                 </p>
             </article>
 
-            <article class="card">
-                <h3>One to one attention</h3>
-                <p>
+            <article class="bg-white rounded-xl p-6 shadow">
+                <h3 class="text-xl font-semibold mb-2">One to one attention</h3>
+                <p class="text-muted m-0">
                     Private lessons keep every session focused on your technique, questions and the songs you want to learn.
                 </p>
             </article>
 
-            <article class="card">
-                <h3>Supportive studio culture</h3>
-                <p>
+            <article class="bg-white rounded-xl p-6 shadow">
+                <h3 class="text-xl font-semibold mb-2">Supportive studio culture</h3>
+                <p class="text-muted m-0">
                     Mistakes are part of learning here. We celebrate progress and keep practice feeling motivating, not stressful.
                 </p>
             </article>
 
-            <article class="card">
-                <h3>Flexible scheduling</h3>
-                <p>
+            <article class="bg-white rounded-xl p-6 shadow">
+                <h3 class="text-xl font-semibold mb-2">Flexible scheduling</h3>
+                <p class="text-muted m-0">
                     Book times that fit school, work and family life, with make-up options for busy weeks.
                 </p>
             </article>
         </section>
 
-        <section class="band-dark cta">
-            <h2>Book your first lesson today</h2>
-            <p>
+        <section class="bg-dark text-white text-center px-8 py-20">
+            <h2 class="text-3xl font-bold mb-4">Book your first lesson today</h2>
+            <p class="text-neutral-300 max-w-xl mx-auto mb-8">
                 Reach out by phone, email, or message and we will find a time that fits your schedule.
             </p>
-            <a href="contact.html" class="btn btn-gold">Book a lesson</a>
+            <a href="contact.html" class="inline-block bg-gold text-ink font-semibold px-7 py-3 rounded-lg hover:bg-golddark mx-2">Book a lesson</a>
         </section>
     </main>
 
-    <footer>
-        <p>
+    <footer class="bg-dark text-white px-8 py-10 flex flex-wrap justify-between gap-8">
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             House Studio builds confident musicians of all ages through warm, personalized instruction in a creative space.
         </p>
 
         <nav aria-label="Footer">
-            <ul>
-                <li><a href="lessons.html">Guitar Lessons</a></li>
-                <li><a href="lessons.html">Piano Lessons</a></li>
-                <li><a href="lessons.html">Vocal Lessons</a></li>
-                <li><a href="lessons.html">Drum Lessons</a></li>
+            <ul class="list-none m-0 p-0">
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Guitar Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Piano Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Vocal Lessons</a></li>
+                <li class="mb-2"><a href="lessons.html" class="text-white hover:text-gold">Drum Lessons</a></li>
             </ul>
         </nav>
 
-        <p>
+        <p class="max-w-xs text-neutral-400 leading-relaxed m-0">
             Studio Hours<br>
             Mon-Fri: 2pm-9pm<br>
             Saturday: 9am-5pm<br>
             Sunday: Closed
         </p>
 
-        <address>
+        <address class="not-italic text-neutral-400 leading-relaxed">
             123 Melody Lane, Portland, OR 97204<br>
             (503) 555-0198<br>
             hello@housestudiopdx.com
         </address>
 
-        <small>
+        <small class="basis-full text-center text-neutral-500 mt-4">
             &copy; 2026 House Studio. All rights reserved. Locally owned music lessons for all ages since 2014.
         </small>
     </footer>
