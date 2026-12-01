@@ -7,6 +7,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
+
+    <script type="module" src="./main.js"></script>
 </head>
 <body>
     <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
@@ -46,28 +48,7 @@
                         <th scope="col" class="bg-dark text-white text-left px-4 py-3">Price per lesson</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr class="even:bg-cream">
-                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Guitar</th>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">Acoustic and electric guitar for beginners to advanced players.</td>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">$45</td>
-                    </tr>
-                    <tr class="even:bg-cream">
-                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Piano</th>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">Classical and contemporary piano with technique, theory, and repertoire.</td>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">$50</td>
-                    </tr>
-                    <tr class="even:bg-cream">
-                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Vocals</th>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">Build confidence, range, and control with one to one vocal coaching.</td>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">$45</td>
-                    </tr>
-                    <tr class="even:bg-cream">
-                        <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">Drums</th>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">Learn rhythm, coordination, and grooves across rock, pop, and jazz.</td>
-                        <td class="text-left px-4 py-3 border-b border-neutral-100">$55</td>
-                    </tr>
-                </tbody>
+                <tbody id="lessons-table-body"></tbody>
             </table>
         </section>
 
