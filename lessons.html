@@ -41,6 +41,7 @@
 
             <table class="w-full max-w-4xl mx-auto bg-white rounded-xl shadow overflow-hidden">
                 <caption class="text-xl font-semibold pb-4">All lessons</caption>
+                
                 <thead>
                     <tr>
                         <th scope="col" class="bg-dark text-white text-left px-4 py-3">Lesson</th>
@@ -50,6 +51,38 @@
                 </thead>
                 <tbody id="lessons-table-body"></tbody>
             </table>
+        </section>
+
+        <section class="bg-cream text-center px-8 pb-16">
+            <h2 class="text-3xl font-bold mb-4">Lesson packages</h2>
+            <p class="max-w-xl mx-auto text-muted mb-8">
+                Book more lessons at once and save. The more you book, the bigger the discount.
+            </p>
+
+            <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-5xl mx-auto"></div>
+        </section>
+
+        <section class="bg-cream px-8 pb-16">
+            <div class="max-w-xl mx-auto bg-white rounded-xl shadow p-8 text-center">
+                <h2 class="text-3xl font-bold mb-2">Price calculator</h2>
+                <p class="text-muted mb-6">
+                    Pick a lesson and a package to see your price.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 text-left">
+                    <div>
+                        <label for="calc-lesson" class="block text-sm font-semibold mb-2">Lesson</label>
+                        <select id="calc-lesson" class="w-full px-4 py-3 rounded-lg border border-neutral-300 bg-white"></select>
+                    </div>
+
+                    <div>
+                        <label for="calc-package" class="block text-sm font-semibold mb-2">Package</label>
+                        <select id="calc-package" class="w-full px-4 py-3 rounded-lg border border-neutral-300 bg-white"></select>
+                    </div>
+                </div>
+
+                <p id="calc-total" class="bg-dark text-gold text-xl font-semibold rounded-lg px-4 py-4 m-0"></p>
+            </div>
         </section>
 
         <section class="bg-cream text-center px-8 py-16 grid grid-cols-1 md:grid-cols-4 gap-6">
@@ -92,6 +125,7 @@
             <p class="text-neutral-300 max-w-xl mx-auto mb-8">
                 Reach out by phone, email, or message and we will find a time that fits your schedule.
             </p>
+
             <a href="contact.html" class="inline-block bg-gold text-ink font-semibold px-7 py-3 rounded-lg hover:bg-golddark mx-2">Book a lesson</a>
         </section>
     </main>
