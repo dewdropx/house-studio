@@ -7,6 +7,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
+
+    <script type="module" src="./main.js"></script>
 </head>
 <body>
     <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
@@ -141,26 +143,7 @@
                 Choose a plan that matches your goals. All packages include private instruction with professional teachers in our studio.
             </p>
 
-            <article class="bg-white rounded-xl p-6 shadow">
-                <h3 class="text-xl font-semibold mb-2">Single trial lesson</h3>
-                <p class="text-muted m-0">
-                    One 45 minute trial lesson. $50 per session. Book any instrument.
-                </p>
-            </article>
-
-            <article class="bg-white rounded-xl p-6 shadow">
-                <h3 class="text-xl font-semibold mb-2">Monthly starter</h3>
-                <p class="text-muted m-0">
-                    Four lessons each month. $180 monthly. Ideal for beginners.
-                </p>
-            </article>
-
-            <article class="bg-white rounded-xl p-6 shadow">
-                <h3 class="text-xl font-semibold mb-2">Monthly premium</h3>
-                <p class="text-muted m-0">
-                    Eight lessons each month. $340 monthly. For dedicated students.
-                </p>
-            </article>
+            <div id="packages-grid" class="col-span-full grid grid-cols-1 md:grid-cols-4 gap-6"></div>
         </section>
 
         <section class="bg-dark text-white text-center px-8 py-20">
