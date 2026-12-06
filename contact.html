@@ -58,7 +58,8 @@
                     <p>
                         <label for="inquiry-instrument" class="block font-semibold mb-1.5">Instrument</label>
 
-                        <select id="inquiry-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                        <select required id="inquiry-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                            <option value="" disabled selected>Choose one</option>
                             <option value="guitar">Guitar</option>
                             <option value="piano">Piano</option>
                             <option value="vocals">Vocals</option>
@@ -68,7 +69,7 @@
 
                     <p>
                         <label for="inquiry-message" class="block font-semibold mb-1.5">Message</label>
-                        <textarea id="inquiry-message" name="message" rows="5" placeholder="Tell us what you want to learn" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold"></textarea>
+                        <textarea required id="inquiry-message" name="message" rows="5" placeholder="Tell us what you want to learn" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold"></textarea>
                     </p>
 
                     <p>
@@ -86,7 +87,8 @@
                     <p>
                         <label for="booking-instrument" class="block font-semibold mb-1.5">Instrument</label>
 
-                        <select id="booking-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                        <select required id="booking-instrument" name="instrument" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                            <option value="" disabled selected>Choose one</option>
                             <option value="guitar">Guitar</option>
                             <option value="piano">Piano</option>
                             <option value="vocals">Vocals</option>
@@ -97,7 +99,8 @@
                     <p>
                         <label for="booking-day" class="block font-semibold mb-1.5">Preferred day</label>
 
-                        <select id="booking-day" name="preferred_day" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                        <select required id="booking-day" name="preferred_day" class="w-full border border-neutral-300 rounded-lg px-3 py-2.5 focus:outline-2 focus:outline-gold">
+                            <option value="" disabled selected>Choose one</option>
                             <option value="monday">Monday</option>
                             <option value="tuesday">Tuesday</option>
                             <option value="wednesday">Wednesday</option>
@@ -111,7 +114,7 @@
                         <legend class="text-base font-semibold mb-2">Preferred time slot</legend>
 
                         <label class="inline-block font-normal mr-5 mb-2">
-                            <input type="radio" name="time_slot" value="afternoon" class="mr-1.5">
+                            <input required type="radio" name="time_slot" value="afternoon" class="mr-1.5">
                             Afternoon, 2pm-5pm
                         </label>
 
@@ -125,7 +128,7 @@
                         <legend class="text-base font-semibold mb-2">Student age group</legend>
 
                         <label class="inline-block font-normal mr-5 mb-2">
-                            <input type="radio" name="age_group" value="kid" class="mr-1.5">
+                            <input required type="radio" name="age_group" value="kid" class="mr-1.5">
                             Kid, 6-12
                         </label>
 
