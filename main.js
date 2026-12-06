@@ -1,5 +1,9 @@
-import {lessons, teachers, packages} from './data.js'
+import {Lesson, Teacher, Package} from './models.js'
 
+const data = await fetch("data.json").then((response) => response.json())
+const lessons = data.lessons.map((item) => new Lesson(item.name, item.price, item.description))
+const teachers = data.teachers.map((item) => new Teacher(item.name, item.specialty, item.image, item.alt))
+const packages = data.packages.map((item) => new Package(item.name, item.lessonCount, item.discountPercent, item.description))
 const lowestPrice = Math.min(...lessons.map((lesson) => lesson.price))
 
 const priceCell = (lesson) => {
@@ -13,7 +17,7 @@ const renderLessons = () => {
     if (!tableBody) return
 
     tableBody.innerHTML = lessons.map((lesson) => `
-        <tr class="even:bg-cream">
+        <tr class= "even:bg-cream">
             <th scope="row" class="text-left px-4 py-3 border-b border-neutral-100">${lesson.name}</th>
             <td class="text-left px-4 py-3 border-b border-neutral-100">${lesson.description}</td>
             <td class="text-left px-4 py-3 border-b border-neutral-100">${priceCell(lesson)}</td>

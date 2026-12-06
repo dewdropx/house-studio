@@ -1,0 +1,64 @@
+{
+    "lessons": [
+        {
+            "name": "Guitar", "price": 45,
+            "description": "Acoustic and electric guitar for beginners to advanced players."
+        },
+        {
+            "name": "Piano", "price": 50,
+            "description": "Classical and contemporary piano with technique, theory, and repertoire."
+        },
+        {
+            "name": "Vocals", "price": 45,
+            "description": "Build confidence, range, and control with one to one vocal coaching."
+        },
+        {
+            "name": "Drums", "price": 55,
+            "description": "Learn rhythm, coordination, and grooves across rock, pop, and jazz."
+        }
+    ],
+
+    "teachers": [
+        {
+            "name": "Daniel Brooks",
+            "specialty": "Guitar - acoustic and electric, 10 years teaching experience",
+            "image": "images/daniel.jpg",
+            "alt": "Daniel Brooks, guitar teacher at House Studio"
+        },
+        {
+            "name": "Eleanor Hayes",
+            "specialty": "Piano - classical and contemporary, patient with beginners",
+            "image": "images/eleanor.jpg",
+            "alt": "Eleanor Hayes, piano teacher at House Studio"
+        },
+        {
+            "name": "Priya Sharma",
+            "specialty": "Vocals - performance coach, all ages",
+            "image": "images/priya.jpg",
+            "alt": "Priya Sharma, vocal coach at House Studio"
+        }
+    ],
+
+    "packages": [
+        {
+            "name": "Single",
+            "lessonCount": 1, "discountPercent": 0,
+            "description": "One lesson, no commitment. A good way to meet a teacher first."
+        },
+        {
+            "name": "Starter",
+            "lessonCount": 4, "discountPercent": 5,
+            "description": "4 lessons per month, ideal for beginners getting started."
+        },
+        {
+            "name": "Standard",
+            "lessonCount": 8, "discountPercent": 10,
+            "description": "8 lessons per month, perfect for consistent learning and progress."
+        },
+        {
+            "name": "Premium",
+            "lessonCount": 12, "discountPercent": 15,
+            "description": "12 lessons per month, for dedicated students looking to accelerate their progress."
+        }
+    ]
+}

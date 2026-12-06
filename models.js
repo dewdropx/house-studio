@@ -1,8 +1,8 @@
 export class Lesson {
-    constructor(name, description, price) {
+    constructor(name, price, description) {
         this.name = name;
-        this.description = description;
         this.price = price;
+        this.description = description;
     }
 
     get priceLabel() {
