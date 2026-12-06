@@ -13,8 +13,11 @@
 <body>
     <header class="sticky top-0 z-10 flex items-center justify-between bg-dark px-8 py-5 text-white text-xl font-semibold">
         House Studio
-        <nav aria-label="Main">
-            <ul class="flex items-center gap-6 list-none m-0 p-0">
+
+        <button id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav" class="md:hidden text-white text-2xl">☰</button>
+
+        <nav id="main-nav" class="hidden md:block absolute top-full left-0 w-full bg-dark px-8 py-4 md:static md:w-auto md:p-0" aria-label="Main">
+            <ul class="flex flex-col gap-4 md:flex-row md:items-center md:gap-6">
                 <li><a href="index.html" class="text-white text-sm font-normal hover:text-gold">Home</a></li>
                 <li><a href="lessons.html" class="text-white text-sm font-normal hover:text-gold">Lessons</a></li>
                 <li><a href="about.html" aria-current="page" class="text-gold text-sm font-normal">About</a></li>
