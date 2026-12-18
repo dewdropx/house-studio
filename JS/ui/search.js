@@ -1,3 +1,5 @@
+import {debounce} from '../utils/debounce.js'
+
 const escapeHtml = (text) => text
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -40,7 +42,7 @@ export const setupSearch = () => {
         row.cells[1].dataset.original = row.cells[1].textContent
     })
 
-    input.addEventListener('input', () => {
+    const filterRows = () => {
         const term = input.value.trim().toLowerCase()
         let visible = 0
 
@@ -55,7 +57,9 @@ export const setupSearch = () => {
             row.classList.toggle("hidden", !match)
             if(match) visible++
         })
-
+        
         emptyNote.classList.toggle("hidden", visible > 0)
-    })
+    }
+
+    input.addEventListener('input', debounce(filterRows, 250))
 }

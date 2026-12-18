@@ -22,7 +22,7 @@ export const renderTeachers = () => {
 
     grid.insertAdjacentHTML('beforeend', teachers.map((teacher) => `
         <figure class="bg-white rounded-xl p-6 shadow m-0">
-            <img src="${teacher.image}" alt="${teacher.alt}" class="block w-full aspect-[3/4] object-cover rounded-lg mb-4">
+            <img src="${teacher.image}" alt="${teacher.alt}" loading="lazy" class="block w-full aspect-[3/4] object-cover rounded-lg mb-4">
             <figcaption>
                 <h3 class="text-xl font-semibold mb-2">${teacher.name}</h3>
                 <p class="text-muted m-0">
