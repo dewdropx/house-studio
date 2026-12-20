@@ -40,3 +40,11 @@ html.reveal-ready [data-reveal].is-visible {
         transition: none;
     }
 }
+
+.testimonial-stage {
+    display: grid;
+}
+
+.testimonial-stage > [data-testimonial] {
+    grid-area: 1 / 1;
+}
