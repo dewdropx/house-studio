@@ -21,7 +21,7 @@ export const renderTeachers = () => {
     if (!grid) return
 
     grid.insertAdjacentHTML('beforeend', teachers.map((teacher) => `
-        <figure class="bg-white rounded-xl p-6 shadow m-0">
+        <figure data-reveal class="bg-white rounded-xl p-6 shadow m-0">
             <img src="${teacher.image}" alt="${teacher.alt}" loading="lazy" class="block w-full aspect-[5/4] object-cover rounded-lg mb-4">
             <figcaption>
                 <h3 class="text-xl font-semibold mb-2">${teacher.name}</h3>
@@ -38,7 +38,7 @@ export const renderPackages = () => {
     if (!grid) return
 
     grid.innerHTML = packages.map((pakage) => `
-        <article class="bg-white rounded-xl p-6 shadow">
+        <article data-reveal class="bg-white rounded-xl p-6 shadow">
             <h3 class="text-xl font-semibold mb-2">${pakage.name}</h3>
             <p class="text-gold font-semibold mb-2">
                 ${pakage.lessonCount} ${lessonWord(pakage.lessonCount)}

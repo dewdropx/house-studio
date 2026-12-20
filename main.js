@@ -4,6 +4,7 @@ import {setupForms} from './JS/ui/forms.js'
 import {setupBackToTop} from './JS/ui/backToTop.js'
 import {setupSearch} from './JS/ui/search.js'
 import {setupTestimonialSlider} from './JS/ui/testimonialSlider.js'
+import {setupScrollReveal} from './JS/ui/scrollReveal.js'
 
 renderLessons()
 renderTeachers()
@@ -14,3 +15,4 @@ setupForms()
 setupBackToTop()
 setupSearch()
 setupTestimonialSlider()
+setupScrollReveal()
