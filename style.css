@@ -48,3 +48,134 @@ html.reveal-ready [data-reveal].is-visible {
 .testimonial-stage > [data-testimonial] {
     grid-area: 1 / 1;
 }
+
+header nav a {
+    display: inline-block;
+    transition: 
+        color 200ms ease,
+        transform 200ms ease;
+}
+
+header nav a:not(.bg-gold):hover {
+    transform: translateY(-2px);
+}
+
+a.bg-gold,
+a.border-2,
+button:not(#menu-toggle):not([data-slide]) {
+    transition: 
+        background-color 200ms ease,
+        color 200ms ease,
+        border-color 200ms ease,
+        transform 200ms ease,
+        box-shadow 200ms ease;
+}
+
+a.bg-gold:hover,
+button:not(#menu-toggle):not([data-slide]):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgb(0 0 0 / 15%);
+}
+
+a.border-2:hover {
+    transform: translateY(-2px);
+}
+
+a.bg-gold:active,
+a.border-2:active,
+button:not(#menu-toggle):not([data-slide]):active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}
+
+article.bg-white,
+figure.bg-white,
+details.bg-white {
+    transition:
+        transform 250ms ease,
+        box-shadow 250ms ease;
+}
+
+@media (hover: hover) {
+    article.bg-white:hover,
+    figure.bg-white:hover,
+    details.bg-white:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgb(0 0 0 / 10%);
+    }
+}
+
+button[data-slide] {
+    transition:
+        transform 200ms ease,
+        background-color 200ms ease;
+}
+
+button[data-slide]:hover {
+    transform: scale(1.3);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header nav a,
+    a.bg-gold,
+    a.border-2,
+    button,
+    article.bg-white,
+    figure.bg-white,
+    details.bg-white {
+        transition: none;
+    }
+
+    header nav a:hover,
+    a.bg-gold:hover,
+    a.border-2:hover,
+    button:hover,
+    article.bg-white:hover,
+    figure.bg-white:hover,
+    details.bg-white:hover {
+        transform: none;
+    }
+}
+
+.mobile-nav {
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    transform: translateY(-8px);
+    transition:
+        max-height 350ms ease,
+        opacity 250ms ease,
+        transform 250ms ease,
+        visibility 250ms ease;
+}
+
+.mobile-nav.is-open {
+    max-height: 400px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+@media (min-width: 48rem) {
+    .mobile-nav {
+        max-height: none;
+        opacity: 1;
+        visibility: visible;
+        overflow: visible;
+        transform: none;
+        transition: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-nav {
+        transition: none;
+    }
+}

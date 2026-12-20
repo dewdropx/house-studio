@@ -5,7 +5,7 @@ export const setupMenu = () => {
     if(!menuButton || !mainNav) return
 
     menuButton.addEventListener('click', () => {
-        const flag = mainNav.classList.toggle("hidden")
-        menuButton.setAttribute("aria-expanded", String(!flag))
+        const isOpen = mainNav.classList.toggle('is-open')
+        menuButton.setAttribute('aria-expanded', String(isOpen))
     })
 }
